@@ -1,0 +1,36 @@
+# 由 opensource/build_repos.py 从主仓生成，请勿手改；改主仓或 repos.yml 后重跑。
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "labs-llm"
+version = "1.54.0"
+description = "模型接入层（provider / 路由 / 长缓存 / 预算）"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "zjnote contributors"}]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Text Processing",
+]
+dependencies = [
+    "labs-core==1.54.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/CWave-007/zjnote-labs-llm"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

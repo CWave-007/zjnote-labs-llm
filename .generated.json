@@ -1,0 +1,85 @@
+{
+ "note": "由 opensource/build_repos.py 从主仓生成，请勿手改；改主仓或 repos.yml 后重跑。",
+ "schema_version": 2,
+ "sha_semantics": "dst_sha256 = 子仓产物哈希（唯一权威，消费方按它复算）；src_sha256 = 主仓源文件当次内容哈希（仅 source/data/vendored）；sha256 为 dst_sha256 的兼容别名（旧消费方仍可读）。",
+ "repo": "labs-llm",
+ "package": "labs_llm",
+ "version": "1.54.0",
+ "source_commit": "26403b5f3e57172ad99125b43109e73fab1b7ef5",
+ "source_dirty": false,
+ "deps": [
+  "core"
+ ],
+ "actual_deps": [
+  "core"
+ ],
+ "allow_upward": [],
+ "patches": [],
+ "files": [
+  {
+   "dst": "src/labs_llm/__init__.py",
+   "kind": "generated",
+   "dst_sha256": "22e829bc1626adb10c2707e3b4a72f6d9e7056dc6969b3620e54431d6c56d1dc",
+   "sha256": "22e829bc1626adb10c2707e3b4a72f6d9e7056dc6969b3620e54431d6c56d1dc"
+  },
+  {
+   "dst": "src/labs_llm/__main__.py",
+   "kind": "generated",
+   "dst_sha256": "62db3b749e80a0000feed327eb5c5edcc05ef4ff168588da2304ded1c827a9a9",
+   "sha256": "62db3b749e80a0000feed327eb5c5edcc05ef4ff168588da2304ded1c827a9a9"
+  },
+  {
+   "dst": "src/labs_llm/budget.py",
+   "kind": "source",
+   "src": "zjnote/llm/budget.py",
+   "src_sha256": "8a57910e1a70d24b1cad72e0fb11cf2f1c44fd9e8b27a72b7420428e406ab6ec",
+   "dst_sha256": "de8c54f3483b14ee970892ffd582406ebd3429a7e802e6606b1fcaedf2424576",
+   "sha256": "de8c54f3483b14ee970892ffd582406ebd3429a7e802e6606b1fcaedf2424576",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_llm/cache.py",
+   "kind": "source",
+   "src": "zjnote/llm/cache.py",
+   "src_sha256": "47611b7eaacb7d1a8fba2a69d428676f1898711da85b7088c41622a7e2038dbd",
+   "dst_sha256": "8613f7db5846013d3f3b7ae129947f454fe9fc632e198a0383f3d06047af4b76",
+   "sha256": "8613f7db5846013d3f3b7ae129947f454fe9fc632e198a0383f3d06047af4b76",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_llm/capability.py",
+   "kind": "source",
+   "src": "zjnote/llm/capability.py",
+   "src_sha256": "72cea6e523b3b484c359a008d56bc226f1ada24f93fc912f8910122566beda11",
+   "dst_sha256": "ed4416aafa762693d749e74457c5b1251b91315494c27554849c3298a3067ffa",
+   "sha256": "ed4416aafa762693d749e74457c5b1251b91315494c27554849c3298a3067ffa",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_llm/client.py",
+   "kind": "source",
+   "src": "zjnote/llm/client.py",
+   "src_sha256": "db432fc8055375fab61fdcf2af0397a01b86a57a5f4fdbe5494af63c2af63c97",
+   "dst_sha256": "25c76177afc57a81d9e4788aafbbfadcf00a82ea458a185463325391e1c91f2e",
+   "sha256": "25c76177afc57a81d9e4788aafbbfadcf00a82ea458a185463325391e1c91f2e",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_llm/prompts.py",
+   "kind": "source",
+   "src": "zjnote/llm/prompts.py",
+   "src_sha256": "a1d4aec5743e9b5b35e039f8320ce8eb823716f3dc0d340d4b44896ed9da300c",
+   "dst_sha256": "a1d4aec5743e9b5b35e039f8320ce8eb823716f3dc0d340d4b44896ed9da300c",
+   "sha256": "a1d4aec5743e9b5b35e039f8320ce8eb823716f3dc0d340d4b44896ed9da300c"
+  },
+  {
+   "dst": "src/labs_llm/providers.py",
+   "kind": "source",
+   "src": "zjnote/llm/providers.py",
+   "src_sha256": "ac2135dd525ffce4830920bde3cf603f9c85aa2115ac64f6fad27e8c53546705",
+   "dst_sha256": "11948b78a2b42c38bd59f74c6ca6f57af310c9af89d22f8ba48c045f40fd88d7",
+   "sha256": "11948b78a2b42c38bd59f74c6ca6f57af310c9af89d22f8ba48c045f40fd88d7",
+   "rewritten": true
+  }
+ ]
+}
